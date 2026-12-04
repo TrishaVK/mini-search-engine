@@ -1,5 +1,7 @@
 # PySearch — Mini Search Engine from Scratch
 
+**[Live Demo — Try PySearch](https://py-search-engine-2uqj.onrender.com/)** *(Hosted on Render Free Tier — first load may take ~30–50s to wake up)*
+
 ![CI — Unit & API Tests](https://github.com/trishaVK/mini-search-engine/actions/workflows/ci.yml/badge.svg)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-306998?logo=python&logoColor=FFD43B)
 ![FastAPI](https://img.shields.io/badge/FastAPI-REST%20API-009688?logo=fastapi&logoColor=white)
